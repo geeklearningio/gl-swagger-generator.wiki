@@ -1,1 +1,2 @@
-# Custom Templates
+# Getting Started
+
