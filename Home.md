@@ -75,7 +75,7 @@ Coming soon.
 As opposed to former gulp-swagger-generator, this new version will support 
 writing custom templates out of the box.
 
-Checkout [detailed instructions](custom-templates.md)
+Checkout [detailed instructions](Custom-Templates.md)
 
 ## Language Pack
 
