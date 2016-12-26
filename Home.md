@@ -59,7 +59,7 @@ in your node based scripts or tools.
 ## Languages
 
 * **CSharp** : Note the generic support is currently extremely limited. 
-    * 
+    * [Net standard](Csharp-Net-Standard)
 * **Typescript** : Generics are not supported atm.
 
 ## Known issues and limitations
