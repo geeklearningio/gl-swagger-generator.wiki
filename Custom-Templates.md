@@ -37,6 +37,7 @@ It first should provide the template name in the form of language-framework_or_c
 
 ## Generation Context Layout
 
+```
 -- root
    |
    -- host
@@ -71,15 +72,16 @@ It first should provide the template name in the form of language-framework_or_c
    -- dependencies : template and additional user dependencies.
    -- ambientTypes : Imported types from user dependencies.
    -- allNamespaces : [Subject to change] namespaces.
-
+```
 
 
 ## Template Context Layout
 
+```
 -- root
    |
    -- api : always contains the full generation context
    -- data : when a selector is used, it contains the selected part of the full generation context
    -- options : it contains the templateOptions passed to the generator by the user.
-
+```
 
