@@ -4,6 +4,41 @@ Welcome to the gl-swagger-generator wiki!
 
 Three different approaches are now available to use this generator.
 
+## CLI
+
+To generate the api client, you need to give it 2 things:
+- The swagger json file of your api, defining all the available methods.
+- A configuration json file, specifying some options for your client generation.
+
+A configuration file looks like this:
+```json
+{
+  "language": "typescript",
+  "framework": "angular",
+  "version": "1.5",
+  "mode": "singleFile",
+  "dependencies": {
+  },
+  "mediaTypesPriorities": {
+    "application/json": 1
+  },
+  "ambientTypes": [
+  ],
+  "templateOptions": {
+    "clientName": "MyAPIClient"
+    "scheme": {
+      "override": "https"
+    },
+    "generateInterface": true
+  }
+}
+```
+
+To generate your API client, just run swaggen with these options:
+```bash
+swaggen --outputPath ./outputpath --options ./swaggen-config.json --schema ./api-swagger.json
+```
+
 ## Gulp
 
 ```bash
@@ -42,10 +77,6 @@ gulp.task('swagger:ts', function () {
 
 
 ```
-
-## CLI
-
-> Documentation coming soon.
 
 ## Node
 
