@@ -92,6 +92,7 @@ in your node based scripts or tools.
 * **CSharp** : Note the generic support is currently extremely limited. 
     * [Net standard](Csharp-Net-Standard)
 * **Typescript** : Generics are not supported atm.
+    * [Angular 1.5](Angular-1.5)
 
 ## Known issues and limitations
 
