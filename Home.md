@@ -7,8 +7,8 @@ Three different approaches are now available to use this generator.
 ## CLI
 
 To generate the api client, you need to give it 2 things:
-- The swagger json file of your api, defining all the available methods.
-- A configuration json file, specifying some options for your client generation.
+- The *swagger json file* of your api, defining all the available methods.
+- A *configuration json file*, specifying some options for your client generation.
 
 A configuration file looks like this:
 ```json
