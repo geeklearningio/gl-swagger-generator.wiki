@@ -29,7 +29,7 @@ Here are the 3 methods exposed by this file that you can edit.
 # Modes
 The angular version has 2 modes available (You can specify the mode in the config json):
 
-## Normal mode
+## `Normal` mode
 This will generate the 2 files. You will need to add the 2 services to your application module.
 
 ### Options
@@ -48,7 +48,7 @@ This will generate the 2 files. You will need to add the 2 services to your appl
 - *generateInterface* Generate the client class Interface to have autocompletion in Typescript.
 
 
-## Package mode
+## `Package` mode
 This will generate an additional file : package.json defining an npm package.
 It is also slightly different from the normal mode in the way it has to be used. The `MyAPIClient.ts` file will define an Angular module named after the `packageName` option. You will need to load this module in your application module and of course, import the file.
 
