@@ -12,6 +12,19 @@ It means that generated client supports .Net 452, .Net462 and NetCoreApps but al
 * Support for Polly Policies : with this you can easily add retry policies and advanced error handling/retry policies without crippling your code.
 * Type mapping : Type from swagger schema can be remapped to type provided by a library (e.g. JsonPatch)
 
+# Modes
+
+This template support three different modes
+
+## `project-msbuild` mode
+This template generates a new msbuild based dotnet core project.
+
+## `project` mode
+This template generates a `project.json` based dotnet core project. This mode will be deprecated, as project.json won't be supported by Microsoft.
+
+This mode requires an additional mandatory option:
+* *projectGuid*: a guid for the xproj project
+
 # Options
 ```json
  "templateOptions": {
@@ -28,17 +41,5 @@ It means that generated client supports .Net 452, .Net462 and NetCoreApps but al
 - *clientName*: The name of the generated file and of the generated class.
 - *rootNamespace*: RootNamespace also used as the package id.
 - *operation/onError/useOKSchema*: tells the generator that the same schema is used on errors (even if the schema has no error schema specified)
-
-# Mode
-
-This template support three different modes
-
-## `project-msbuild` mode
-This template generates a new msbuild based dotnet core project.
-
-## `project` mode
-This template generates a `project.json` based dotnet core project. This mode will be deprecated, as project.json won't be supported by Microsoft.
-
-##
 
 
