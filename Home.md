@@ -99,7 +99,6 @@ in your node based scripts or tools.
 * No advanced date/time management especially in TypeScript
 * Generics are mostly not supported atm.
 * Templates: fix indentation
-* Generation context should keep track of underlying swagger schema objects.
 
 # How it works
 
@@ -109,6 +108,7 @@ and a language provider.
 
 When executed, a `Generator` will :
 * Load swagger document
+* Execute custom swagger visitors
 * Load the template
 * Generate the model
 * Apply template files to the model
@@ -127,7 +127,7 @@ The inputs are :
 * Options
 
 1. **Swagger Visitors** are the first step in the generation process :
-    * [WIP] Custom Visitors : This is an extensibility point. With swagger visitors
+    * [Custom Visitors] : This is an extensibility point. With swagger visitors
     you can perform operation such as swagger schema modification prior to 
     any other operation.
     * ContextBuilder : This is a swagger visitor in charge of detecting definitions
