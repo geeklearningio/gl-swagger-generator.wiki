@@ -127,7 +127,7 @@ The inputs are :
 * Options
 
 1. **Swagger Visitors** are the first step in the generation process :
-    * [Custom Visitors] : This is an extensibility point. With swagger visitors
+    * [Custom Visitors](Custom-Visitors) : This is an extensibility point. With swagger visitors
     you can perform operation such as swagger schema modification prior to 
     any other operation.
     * ContextBuilder : This is a swagger visitor in charge of detecting definitions
