@@ -1,3 +1,9 @@
+It is possible to pass custom swagger visitors. It has to be in the form of an array of factories. the factories can be plain js (in gulp) or string in cli json file.
+
+It can be particularly useful when presented a malformed swagger file (duplicated operationId, wrong basePath, parameterName conflicting with language keywords).
+
+The following example will drop the basePath (heaps of swagger schema have a slash there which is a mistake according to the spec). It will also look form some other mistakes and fix them accordingly.
+
 ```
 "customSchemaVisitors" : [
                 `() => { 
